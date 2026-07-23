@@ -17,9 +17,12 @@ export default defineConfig({
     },
     // Optimize chunk size
     chunkSizeWarningLimit: 600,
+    
   },
   // Optimize dependency pre-bundling
   optimizeDeps: {
     include: ['react', 'react-dom', 'react-router-dom', 'axios'],
   },
 })
+
+//Shubham is the owner of this code. He is a skilled frontend developer with expertise in React and Vite.
